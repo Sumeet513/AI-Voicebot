@@ -1,0 +1,7 @@
+patient__name,dob,insurance_payer_name,insurance_type,plan_name,subscriber_id,group_id,diagnosis_code,provider_no,provider_telecom
+Roman Tom Murch,2002-07-04,Sw_insurance,Secondary,Unknown,,,H02.839,12349627890,919730342205
+Jonathan Michael Carter,1985-04-12,Blue Shield of California,Primary,Unknown,,,J45.909,12349627890,123215
+Jan T Murch,2003-07-30,Springfield_Insurance,Secondary,Unknown,,,,Unknown,
+Chim L Murch,2007-07-31,MediSure Insurance Corp,Secondary,Unknown,,,,Unknown,
+Rohit Ma Mali,2011-08-04,Sw_insurance,Secondary,Unknown,,,,Unknown,
+Divay J Thomsan,2000-08-03,Sw_insurance,Primary,Unknown,,,,Unknown,

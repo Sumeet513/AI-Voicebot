@@ -1,0 +1,7 @@
+patient__name,dob,insurance_payer_name,insurance_type,plan_name,subscriber_id,group_id,diagnosis_code,phone_number
+John Smith,1980-05-15,Blue Cross Blue Shield,Primary,Blue Advantage,XYZ123456789,GRP987654321,J45.901,+11234567890
+Jane Doe,1992-08-22,United Healthcare,Secondary,Optimum Plan,ABC987654321,GRP123456789,I10,+19876543210
+Emily Johnson,1975-11-30,Aetna,Primary,Aetna Premier,LMN123456789,GRP456789012,E11.9,+12345678901
+Michael Brown,1988-03-10,Cigna,Primary,Cigna Health Savings,OPQ123456789,GRP234567890,I25.10,+10987654321
+Sarah Davis,2000-01-05,Humana,Secondary,Humana Gold Plus,RST123456789,GRP345678901,F32.9,+11223344556
+David Wilson,1965-07-20,Medicare,Primary,Medicare Part B,UVW123456789,GRP456789012,I50.9,+12345678901
